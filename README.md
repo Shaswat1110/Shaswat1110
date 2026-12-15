@@ -35,29 +35,56 @@ I care less about a model that "works" and more about *knowing how well it works
 
 ## Featured projects
 
-### 🚗 [RoadVision](https://github.com/Shaswat1110/RoadVision)
-*Road-scene segmentation on dashcam video: SegFormer-B0 vs DeepLabV3+, trained on 7,895 images and tested on 1,005 images from **116 cars the model never saw**.*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**0.846 vs 0.843 mIoU**, a tie confirmed with a paired bootstrap. **54%** of errors sit within 4 px of class edges, and dropping the 9% most uncertain pixels removes **~86%** of errors. DeepLabV3+ runs **1.5x faster** on CPU (84 ms vs 126 ms).  
-<sub>Python · PyTorch · ONNX · FastAPI · React · TypeScript</sub>
+**🚗 RoadVision** — Road-Scene Segmentation
 
-### 🔎 [Supply Chain Analytics Copilot](https://github.com/Shaswat1110/supply-chain-copilot)
-*Ask supply chain questions in plain English and get answers from **99,441 orders** through read-only, SELECT-only text-to-SQL with one error-driven retry.*
+SegFormer-B0 vs DeepLabV3+ on dashcam video, tested on **116 cars it never saw**. **0.846 vs 0.843 mIoU** (a tie, confirmed by paired bootstrap). Dropping the 9% most uncertain pixels removes **~86%** of errors.
 
-Execution accuracy went **79% → 89%** on a 56-question gold set. It also has BM25 policy search with citations (12/14 right in the top 3), role-based login (scrypt, signed tokens, rate limits) and a Docker + CI + Render deploy.  
-<sub>Python · FastAPI · DuckDB · BM25 · React · Docker</sub>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 
-### ⚽ [League Predictor](https://github.com/Shaswat1110/league-predictor) · [live site](https://league-predictor.pages.dev)
-*Title, top-four, relegation and top-scorer odds for **7 leagues** from a Poisson + Elo model and **20,000 simulated seasons**.*
+<a href="https://github.com/Shaswat1110/RoadVision"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a>
 
-Beats a baseline on held-out log loss in **6 of 7 leagues**, and its 80% ranges hold the real points total for **78-90%** of clubs. It refreshes and deploys **twice a day** through GitHub Actions.  
-<sub>Python · Poisson · Elo · Monte Carlo · Cloudflare Pages</sub>
+</td>
+<td width="50%" valign="top">
 
-### 🏆 [Intelligent Candidate Ranking](https://github.com/Shaswat1110/redrob-hackathon-ranking)
-*Hackathon project: a two-stage ranker for **100,000 candidate profiles**. BM25 and dense embeddings fused with RRF to a top 1,000, then cross-encoder reranking, all precomputed offline.*
+**🔎 Supply Chain Copilot** — Text-to-SQL
 
-The runtime ranker finishes in **under 10 seconds** on CPU (the limit was 5 minutes) with O(1) memory, using only Python and Pandas.  
-<sub>Python · BM25 · Sentence Transformers · Cross-Encoder · RRF</sub>
+Plain-English questions over **99,441 orders**, read-only SELECT queries with one error-driven retry. Accuracy **79% → 89%** on a 56-question gold set, plus cited BM25 policy search and role-based login.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/> <img src="https://img.shields.io/badge/BM25-334155?style=flat-square" alt="BM25"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
+
+<a href="https://github.com/Shaswat1110/supply-chain-copilot"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**⚽ League Predictor** — Football Season Forecasts
+
+Title, top-four, relegation and top-scorer odds for **7 leagues** from **20,000 simulated seasons**. Beats a baseline on log loss in **6 of 7 leagues**; refreshes and deploys twice a day.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Poisson_+_Elo-334155?style=flat-square" alt="Poisson + Elo"/> <img src="https://img.shields.io/badge/Monte_Carlo-334155?style=flat-square" alt="Monte Carlo"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages"/>
+
+<a href="https://github.com/Shaswat1110/league-predictor"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a> <a href="https://league-predictor.pages.dev"><img src="https://img.shields.io/badge/Live_site-38BDF8?style=flat-square&logo=cloudflarepages&logoColor=black" alt="Live site"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+**🏆 Candidate Ranking** — Hackathon Project
+
+Two-stage ranker for **100,000 profiles**: BM25 + embeddings fused with RRF to a top 1,000, then cross-encoder reranking. Runs in **under 10 s** on CPU (limit: 5 min) with O(1) memory.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/BM25-334155?style=flat-square" alt="BM25"/> <img src="https://img.shields.io/badge/Sentence_Transformers-334155?style=flat-square" alt="Sentence Transformers"/> <img src="https://img.shields.io/badge/Cross--Encoder-334155?style=flat-square" alt="Cross-Encoder"/> <img src="https://img.shields.io/badge/RRF-334155?style=flat-square" alt="RRF"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+
+<a href="https://github.com/Shaswat1110/redrob-hackathon-ranking"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a>
+
+</td>
+</tr>
+</table>
 
 ## Tools I use
 
@@ -86,15 +113,6 @@ The runtime ranker finishes in **under 10 seconds** on CPU (the limit was 5 minu
 
 - **Virtual try-on:** human parsing, pose, garment alignment, ViT, thin-plate spline warping and diffusion models. Co-writing a theory paper with a faculty mentor.
 - **Neuromorphic computing:** a proof of concept in [`neuromorphic-poc`](https://github.com/Shaswat1110/neuromorphic-poc).
-- **Deep learning, formally:** Elite + Silver medalist in NPTEL's Deep Learning (IIT Ropar, 87%).
-
-## Certifications and experience
-
-- 🏅 **Deep Learning, Elite + Silver Medalist** · [NPTEL, IIT Ropar](https://drive.google.com/file/d/13N7e9WGMaTcE8nKTOzo0Z4LQlj6fZhLQ/view?usp=sharing)
-- 📚 **Supervised Machine Learning: Regression and Classification** · [DeepLearning.AI and Stanford Online](https://coursera.org/share/4588a71c3687ee73bf9eaf0549a70b81)
-- 📚 **Advanced Learning Algorithms** · [DeepLearning.AI and Stanford Online](https://coursera.org/share/aafddaaf6ef9804b68c66fd570dc7c63)
-- ☕ **J.P. Morgan Software Engineering Virtual Experience** · [Forage](https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_6a33d4fb315e8f0712c2a425_1782150190086_completion_certificate.pdf): Kafka listener in a Spring Boot service
-- 🎤 **Reverb Debate Club** · Asian Parliamentary and Oxford tournaments
 
 ## GitHub activity
 
