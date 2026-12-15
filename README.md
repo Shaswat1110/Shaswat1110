@@ -125,7 +125,7 @@ Two-stage ranker for **100,000 profiles**: BM25 + embeddings fused with RRF to a
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Shaswat1110&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=64748B&dates=64748B&currStreakNum=64748B&sideNums=64748B" height="165" alt="GitHub streak"/>
-  <img src="https://leetcard.jacoblin.cool/Shaswat1110?theme=dark&font=JetBrains%20Mono&ext=activity&border=0" height="165" alt="LeetCode stats"/>
+  <img src="https://leetcard.jacoblin.cool/Shaswat1110?theme=dark&font=JetBrains%20Mono&border=0" height="165" alt="LeetCode stats"/>
 </p>
 
 <p align="center">
