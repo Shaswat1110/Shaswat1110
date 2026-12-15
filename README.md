@@ -25,7 +25,11 @@ I'm a third-year **B.Tech CSE** student at **SMIT, Sikkim**, and I build end-to-
 
 I care less about a model that "works" and more about *knowing how well it works*: splitting data by car instead of by image to stop leakage, confirming ties with a paired bootstrap, and gating every deploy behind checks. Three projects are live on my GitHub, each with an evaluation I can defend.
 
-**What I work on**
+<br clear="right"/>
+
+---
+
+### What I work on
 
 🧠 **Machine learning:** computer vision, segmentation, probabilistic forecasting, ranking and retrieval, with error analysis instead of just a headline score.  
 🛠️ **Full-stack:** FastAPI and React apps with auth, background jobs, ONNX export and real test suites (pytest, Vitest, Playwright, axe).  
