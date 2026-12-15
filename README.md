@@ -3,14 +3,13 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:115E59,100:38BDF8&height=185&section=header&text=Shaswat%20Tiwari&fontSize=46&fontColor=F8FAFC&fontAlignY=36&desc=ML%20Engineering%20%7C%20Full-Stack%20%7C%20Measured%20Systems&descSize=16&descAlignY=59&animation=fadeIn" alt="Shaswat Tiwari — ML Engineering, Full-Stack, Measured Systems" />
 
 <a href="https://github.com/Shaswat1110">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+ML+systems+and+measuring+them+honestly;0.846+mIoU+on+116+unseen+cars;89%25+text-to-SQL+accuracy+on+a+56-question+gold+set;20%2C000+simulated+seasons+across+7+leagues;Open+to+SDE+%2F+ML+engineering+internships" alt="Animated intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Builds+ML+systems%2C+then+measures+them+honestly;RoadVision%3A+road+segmentation%2C+0.846+mIoU+on+116+unseen+cars;Supply+Chain+Copilot%3A+plain-English+to+SQL%2C+89%25+accurate;League+Predictor%3A+20%2C000+simulated+seasons%2C+7+leagues;Open+to+SDE+%2F+ML+engineering+internships" alt="Animated intro" />
 </a>
 
 <p>
   <a href="https://www.linkedin.com/in/shaswattiwari1110"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/Shaswat1110"><img src="https://img.shields.io/badge/LeetCode-Shaswat1110-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="mailto:shaswattiwari1110@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://drive.google.com/file/d/13N7e9WGMaTcE8nKTOzo0Z4LQlj6fZhLQ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View_PDF-115E59?style=flat-square&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shaswattiwari1110@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Shaswat1110&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
@@ -29,7 +28,7 @@
 </td>
 <td valign="middle">
 
-I'm a third-year **B.Tech CSE** student at **SMIT, Sikkim** (CGPA 8.03), and I build end-to-end ML and full-stack systems that I can put numbers on.
+I'm a third-year **B.Tech CSE** student at **SMIT, Sikkim**, and I build end-to-end ML and full-stack systems that I can put numbers on.
 
 I care less about a model that "works" and more about *knowing how well it works*: splitting data by car instead of by image to stop leakage, confirming ties with a paired bootstrap, and gating every deploy behind checks. Three projects are live on my GitHub, each with an evaluation I can defend.
 
@@ -158,7 +157,7 @@ Hackathon project: a two-stage ranker for **100,000 candidate profiles**. BM25 +
 
 ## Certifications and experience
 
-- 🏅 **Deep Learning, Elite + Silver Medalist** · NPTEL, IIT Ropar
+- 🏅 **Deep Learning, Elite + Silver Medalist** · [NPTEL, IIT Ropar](https://drive.google.com/file/d/13N7e9WGMaTcE8nKTOzo0Z4LQlj6fZhLQ/view?usp=sharing)
 - 📚 **Supervised Machine Learning: Regression and Classification** · [DeepLearning.AI and Stanford Online](https://coursera.org/share/4588a71c3687ee73bf9eaf0549a70b81)
 - 📚 **Advanced Learning Algorithms** · [DeepLearning.AI and Stanford Online](https://coursera.org/share/aafddaaf6ef9804b68c66fd570dc7c63)
 - ☕ **J.P. Morgan Software Engineering Virtual Experience** · [Forage](https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_6a33d4fb315e8f0712c2a425_1782150190086_completion_certificate.pdf): Kafka listener in a Spring Boot service
