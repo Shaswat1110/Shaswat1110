@@ -114,7 +114,7 @@ Two-stage ranker for **100,000 profiles**: BM25 + embeddings fused with RRF to a
 ## Currently exploring
 
 - **Virtual try-on:** human parsing, pose, garment alignment, ViT, thin-plate spline warping and diffusion models. Co-writing a theory paper with a faculty mentor.
-- **Neuromorphic computing:** a proof of concept in [`neuromorphic-poc`](https://github.com/Shaswat1110/neuromorphic-poc).
+- **Full-stack SaaS:** learning to build complete SaaS applications end to end.
 
 ## GitHub activity
 
