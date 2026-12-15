@@ -19,112 +19,45 @@
 
 ## A little about me
 
-<table>
-<tr>
-<td width="200" valign="middle" align="center">
-
-<img src="assets/profile.png" width="180" alt="Shaswat Tiwari"/>
-
-</td>
-<td valign="middle">
+<img align="right" src="assets/profile.png" width="170" alt="Shaswat Tiwari"/>
 
 I'm a third-year **B.Tech CSE** student at **SMIT, Sikkim**, and I build end-to-end ML and full-stack systems that I can put numbers on.
 
 I care less about a model that "works" and more about *knowing how well it works*: splitting data by car instead of by image to stop leakage, confirming ties with a paired bootstrap, and gating every deploy behind checks. Three projects are live on my GitHub, each with an evaluation I can defend.
 
-</td>
-</tr>
-</table>
+**What I work on**
 
-## What I work on
+🧠 **Machine learning:** computer vision, segmentation, probabilistic forecasting, ranking and retrieval, with error analysis instead of just a headline score.  
+🛠️ **Full-stack:** FastAPI and React apps with auth, background jobs, ONNX export and real test suites (pytest, Vitest, Playwright, axe).  
+🚀 **Shipping:** Docker, GitHub Actions CI/CD, scheduled refresh-and-deploy pipelines, and checks that gate every publish.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Machine learning
-
-Computer vision, segmentation, probabilistic forecasting, ranking and retrieval, with honest evaluation and error analysis.
-
-</td>
-<td width="33%" valign="top">
-
-### Full-stack
-
-FastAPI and React apps with auth, background jobs, ONNX export and real test suites (pytest, Vitest, Playwright, axe).
-
-</td>
-<td width="33%" valign="top">
-
-### Shipping
-
-Docker, GitHub Actions CI/CD, scheduled refresh-and-deploy pipelines, and checks that gate every publish.
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🚗 [RoadVision](https://github.com/Shaswat1110/RoadVision)
+*Road-scene segmentation on dashcam video: SegFormer-B0 vs DeepLabV3+, trained on 7,895 images and tested on 1,005 images from **116 cars the model never saw**.*
 
-### [RoadVision](https://github.com/Shaswat1110/RoadVision)
-
-Road-scene segmentation on dashcam video. **SegFormer-B0 vs DeepLabV3+** on 7,895 training images, tested on 1,005 held-out images from **116 unseen cars**.
-
-- **0.846 vs 0.843 mIoU**, a tie confirmed with a paired bootstrap
-- **54%** of errors sit within 4 px of class edges
-- Dropping the 9% most uncertain pixels removes **~86%** of errors
-- DeepLabV3+ is **1.5x faster** on CPU (84 ms vs 126 ms)
-
+**0.846 vs 0.843 mIoU**, a tie confirmed with a paired bootstrap. **54%** of errors sit within 4 px of class edges, and dropping the 9% most uncertain pixels removes **~86%** of errors. DeepLabV3+ runs **1.5x faster** on CPU (84 ms vs 126 ms).  
 <sub>Python · PyTorch · ONNX · FastAPI · React · TypeScript</sub>
 
-</td>
-<td width="50%" valign="top">
+### 🔎 [Supply Chain Analytics Copilot](https://github.com/Shaswat1110/supply-chain-copilot)
+*Ask supply chain questions in plain English and get answers from **99,441 orders** through read-only, SELECT-only text-to-SQL with one error-driven retry.*
 
-### [Supply Chain Analytics Copilot](https://github.com/Shaswat1110/supply-chain-copilot)
-
-Ask supply chain questions in plain English. **Text-to-SQL** over **99,441 orders**, read-only and SELECT-only, with one error-driven retry.
-
-- **79% → 89%** execution accuracy on a 56-question gold set
-- BM25 policy search with citations (12/14 right in top 3)
-- Role-based login (scrypt, signed tokens, rate limits)
-- Docker, CI and Render deploy
-
+Execution accuracy went **79% → 89%** on a 56-question gold set. It also has BM25 policy search with citations (12/14 right in the top 3), role-based login (scrypt, signed tokens, rate limits) and a Docker + CI + Render deploy.  
 <sub>Python · FastAPI · DuckDB · BM25 · React · Docker</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### ⚽ [League Predictor](https://github.com/Shaswat1110/league-predictor) · [live site](https://league-predictor.pages.dev)
+*Title, top-four, relegation and top-scorer odds for **7 leagues** from a Poisson + Elo model and **20,000 simulated seasons**.*
 
-### [League Predictor](https://github.com/Shaswat1110/league-predictor) · [live](https://league-predictor.pages.dev)
-
-Title, top-four, relegation and top-scorer odds for **7 leagues** from a Poisson + Elo model and **20,000 simulated seasons**.
-
-- Beats a baseline on held-out log loss in **6 of 7 leagues**
-- 80% ranges hold the real points total for **78-90%** of clubs
-- Refreshes and deploys **twice a day** via GitHub Actions
-
+Beats a baseline on held-out log loss in **6 of 7 leagues**, and its 80% ranges hold the real points total for **78-90%** of clubs. It refreshes and deploys **twice a day** through GitHub Actions.  
 <sub>Python · Poisson · Elo · Monte Carlo · Cloudflare Pages</sub>
 
-</td>
-<td width="50%" valign="top">
+### 🏆 [Intelligent Candidate Ranking](https://github.com/Shaswat1110/redrob-hackathon-ranking)
+*Hackathon project: a two-stage ranker for **100,000 candidate profiles**. BM25 and dense embeddings fused with RRF to a top 1,000, then cross-encoder reranking, all precomputed offline.*
 
-### [Intelligent Candidate Ranking](https://github.com/Shaswat1110/redrob-hackathon-ranking)
-
-Hackathon project: a two-stage ranker for **100,000 candidate profiles**. BM25 + dense embeddings fused with RRF to a top 1,000, then cross-encoder reranking, all precomputed offline.
-
-- Runtime ranker finishes in **under 10 s** on CPU (limit was 5 min)
-- O(1) memory using only Python and Pandas
-
+The runtime ranker finishes in **under 10 seconds** on CPU (the limit was 5 minutes) with O(1) memory, using only Python and Pandas.  
 <sub>Python · BM25 · Sentence Transformers · Cross-Encoder · RRF</sub>
-
-</td>
-</tr>
-</table>
 
 ## Tools I use
 
@@ -137,7 +70,7 @@ Hackathon project: a two-stage ranker for **100,000 candidate profiles**. BM25 +
 **Frameworks, ML and web**
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas,fastapi,react,nodejs,spring" alt="PyTorch, scikit-learn, NumPy, Pandas, FastAPI, React, Node.js, Spring Boot"/>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,react,nodejs,spring" alt="PyTorch, scikit-learn, FastAPI, React, Node.js, Spring Boot"/>
 </p>
 
 **Tools and databases**
@@ -147,7 +80,7 @@ Hackathon project: a two-stage ranker for **100,000 candidate profiles**. BM25 +
 </p>
 
 **AI / ML:** Deep Learning · Computer Vision · Vision Transformers · Diffusion Models · Generative AI · Text-to-SQL / RAG  
-**Also:** ONNX · DuckDB · Playwright · SQL
+**Also:** NumPy · Pandas · ONNX · DuckDB · Playwright · SQL
 
 ## Currently exploring
 
