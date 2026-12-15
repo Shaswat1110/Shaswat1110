@@ -23,7 +23,7 @@
 
 I'm a third-year **B.Tech CSE** student at **SMIT, Sikkim**, and I build end-to-end ML and full-stack systems that I can put numbers on.
 
-I like to understand how something works at the concept level first, then build it and run it to see if it holds up. That's why I care less about a model that "works" and more about *knowing how well it works*: I test on data it has never seen (in RoadVision, whole cars are held out, so near-identical frames of the same car can't leak into the test set), confirm close results with a statistical test, and gate every deploy behind automated checks. Three personal projects and a hackathon build are below, each with numbers I can defend.
+I like to understand how something works at the concept level first, then build it and run it to see if it holds up. I care less about a model that "works" than about *knowing how well it works*, so I test on data it has never seen and back every claim with numbers.
 
 <br clear="right"/>
 
