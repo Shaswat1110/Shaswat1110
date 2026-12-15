@@ -35,8 +35,6 @@ I care less about a model that "works" and more about *knowing how well it works
 🛠️ **Full-stack:** FastAPI and React apps with auth, background jobs, ONNX export and real test suites (pytest, Vitest, Playwright, axe).  
 🚀 **Shipping:** Docker, GitHub Actions CI/CD, scheduled refresh-and-deploy pipelines, and checks that gate every publish.
 
-<br clear="right"/>
-
 ## Featured projects
 
 <table>
