@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:115E59,100:38BDF8&height=185&section=header&text=Shaswat%20Tiwari&fontSize=46&fontColor=F8FAFC&fontAlignY=36&desc=ML%20Engineering%20%7C%20Full-Stack%20%7C%20Measured%20Systems&descSize=16&descAlignY=59&animation=fadeIn" alt="Shaswat Tiwari — ML Engineering, Full-Stack, Measured Systems" />
 
 <a href="https://github.com/Shaswat1110">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Builds+ML+systems%2C+then+measures+them+honestly;RoadVision%3A+road+segmentation%2C+0.846+mIoU+on+116+unseen+cars;Supply+Chain+Copilot%3A+plain-English+to+SQL%2C+89%25+accurate;League+Predictor%3A+20%2C000+simulated+seasons%2C+7+leagues;SpikeSense%3A+gesture+recognition+with+spiking+neural+networks;Offer+Lens%3A+understand+an+investor+offer+before+signing;Open+to+SDE+%2F+ML+engineering+internships" alt="Animated intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Builds+full-stack+apps+and+ML+systems%2C+end+to+end;Full-stack%3A+React%2C+Next.js+and+FastAPI+apps%2C+live+and+tested;RoadVision%3A+road+segmentation%2C+0.846+mIoU+on+116+unseen+cars;Supply+Chain+Copilot%3A+plain-English+to+SQL%2C+89%25+accurate;League+Predictor%3A+20%2C000+simulated+seasons%2C+7+leagues;SpikeSense%3A+gesture+recognition+with+spiking+neural+networks;Offer+Lens%3A+understand+an+investor+offer+before+signing;Open+to+SDE+%2F+full-stack+%2F+ML+internships" alt="Animated intro" />
 </a>
 
 <p>
