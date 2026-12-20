@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:115E59,100:38BDF8&height=185&section=header&text=Shaswat%20Tiwari&fontSize=46&fontColor=F8FAFC&fontAlignY=36&desc=ML%20Engineering%20%7C%20Full-Stack%20%7C%20Measured%20Systems&descSize=16&descAlignY=59&animation=fadeIn" alt="Shaswat Tiwari — ML Engineering, Full-Stack, Measured Systems" />
 
 <a href="https://github.com/Shaswat1110">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Builds+ML+systems%2C+then+measures+them+honestly;RoadVision%3A+road+segmentation%2C+0.846+mIoU+on+116+unseen+cars;Supply+Chain+Copilot%3A+plain-English+to+SQL%2C+89%25+accurate;League+Predictor%3A+20%2C000+simulated+seasons%2C+7+leagues;SpikeSense%3A+gesture+recognition+with+spiking+neural+networks;Open+to+SDE+%2F+ML+engineering+internships" alt="Animated intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Builds+ML+systems%2C+then+measures+them+honestly;RoadVision%3A+road+segmentation%2C+0.846+mIoU+on+116+unseen+cars;Supply+Chain+Copilot%3A+plain-English+to+SQL%2C+89%25+accurate;League+Predictor%3A+20%2C000+simulated+seasons%2C+7+leagues;SpikeSense%3A+gesture+recognition+with+spiking+neural+networks;Offer+Lens%3A+understand+an+investor+offer+before+signing;Open+to+SDE+%2F+ML+engineering+internships" alt="Animated intro" />
 </a>
 
 <p>
@@ -83,6 +83,30 @@ Gesture recognition from event-camera data, **92.4% accurate on people it never 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/SpikingJelly-334155?style=flat-square" alt="SpikingJelly"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
 
 <a href="https://github.com/Shaswat1110/spikesense"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a> <a href="https://shaswat1110.github.io/spikesense/demo/"><img src="https://img.shields.io/badge/Live_demo-38BDF8?style=flat-square&logo=github&logoColor=black" alt="Live demo"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**📄 Offer Lens** — AI Term-Sheet Advisor
+
+Helps founders understand an investor's offer **before signing**: the AI reads, code calculates, the founder approves at **two checkpoints**. **283 of 283** tests pass. Team of two; I did most of the development.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-334155?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+
+<a href="https://github.com/Shaswat1110/offer-lens"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a> <a href="https://offer-lens-one.vercel.app"><img src="https://img.shields.io/badge/Live_demo-38BDF8?style=flat-square&logo=vercel&logoColor=black" alt="Live demo"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+**🏆 Candidate Ranking** — Redrob Hackathon
+
+Two-stage ranker for **100,000 profiles**: BM25 + embeddings fused with RRF to a top 1,000, then cross-encoder reranking. Runs in **under 10 s** on CPU (limit: 5 min) with O(1) memory.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/BM25-334155?style=flat-square" alt="BM25"/> <img src="https://img.shields.io/badge/Sentence_Transformers-334155?style=flat-square" alt="Sentence Transformers"/> <img src="https://img.shields.io/badge/Cross--Encoder-334155?style=flat-square" alt="Cross-Encoder"/> <img src="https://img.shields.io/badge/RRF-334155?style=flat-square" alt="RRF"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+
+<a href="https://github.com/Shaswat1110/redrob-hackathon-ranking"><img src="https://img.shields.io/badge/View_repo-115E59?style=flat-square&logo=github&logoColor=white" alt="View repo"/></a> <a href="https://colab.research.google.com/drive/15Nj25tDUI71cQSngzW6CjCTUD0x_Zk90?usp=sharing"><img src="https://img.shields.io/badge/Colab_demo-38BDF8?style=flat-square&logo=googlecolab&logoColor=black" alt="Colab demo"/></a>
 
 </td>
 </tr>
